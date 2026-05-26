@@ -1,0 +1,65 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #6b7272ad;
+    font-size: 3rem;
+}
+#container{
+    align-items: center;
+    padding: 20px;
+    border: 5px solid;
+    border-radius: 30px;
+    background-color: aliceblue;
+    max-width: 500px;
+}
+#display{
+    font-display: flex;
+    flex-direction: column;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 4rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px rgba(31, 29, 29, 0.685) ;
+}
+#btnContainer button{
+    min-width: 100px;
+    padding: 10px 15px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: backgroud-color 0.5s ease;
+}
+#startBtn{
+    background-color: hsl(120, 86%, 43%);
+}
+#startBtn:hover{
+    background-color: hsl(120, 86%, 33%);
+}
+#stopBtn{
+    background-color: hsla(0, 83%, 53%, 0.959);
+}
+#stopBtn:hover{
+    background-color: hsla(0, 83%, 43%, 0.959);
+}
+#resetBtn{
+    background-color: hsl(240, 75%, 51%);
+}
+#resetBtn:hover{
+    background-color: hsl(240, 75%, 41%);
+}
+#lapBtn{
+    background-color: hsl(300, 75%, 50%);
+}
+#lapBtn:hover{
+    background-color: hsl(300, 75%, 40%);
+}
+#laps{
+    font-display: flex;
+    flex-direction: column;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 4rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px rgba(31, 29, 29, 0.685) ;
+}
